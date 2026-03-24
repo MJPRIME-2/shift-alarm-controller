@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.mjprime.shiftalarm.ShiftRepositoryImplTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-03-24T07:24:20" hostname="HP-EliteDesk-800-G3-2" time="0.13">
+  <properties/>
+  <testcase name="createProfile succeeds for pro" classname="com.mjprime.shiftalarm.ShiftRepositoryImplTest" time="0.121"/>
+  <testcase name="createProfile fails at free limit" classname="com.mjprime.shiftalarm.ShiftRepositoryImplTest" time="0.004"/>
+  <testcase name="activate delegates to dao" classname="com.mjprime.shiftalarm.ShiftRepositoryImplTest" time="0.005"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

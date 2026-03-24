@@ -1,0 +1,141 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.mjprime.shiftalarm"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+11-->/home/mjprime/.openclaw/workspace-vidya/builds/shift-alarm-controller/app/src/main/AndroidManifest.xml:2:5-79
+11-->/home/mjprime/.openclaw/workspace-vidya/builds/shift-alarm-controller/app/src/main/AndroidManifest.xml:2:22-76
+12    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+12-->/home/mjprime/.openclaw/workspace-vidya/builds/shift-alarm-controller/app/src/main/AndroidManifest.xml:3:5-74
+12-->/home/mjprime/.openclaw/workspace-vidya/builds/shift-alarm-controller/app/src/main/AndroidManifest.xml:3:22-71
+13
+14    <permission
+14-->[androidx.core:core:1.13.1] /home/mjprime/.gradle/caches/transforms-4/d5bb0c7e27c6c04f471b7154985dcbfe/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+15        android:name="com.mjprime.shiftalarm.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+15-->[androidx.core:core:1.13.1] /home/mjprime/.gradle/caches/transforms-4/d5bb0c7e27c6c04f471b7154985dcbfe/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+16        android:protectionLevel="signature" />
+16-->[androidx.core:core:1.13.1] /home/mjprime/.gradle/caches/transforms-4/d5bb0c7e27c6c04f471b7154985dcbfe/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+17
+18    <uses-permission android:name="com.mjprime.shiftalarm.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+18-->[androidx.core:core:1.13.1] /home/mjprime/.gradle/caches/transforms-4/d5bb0c7e27c6c04f471b7154985dcbfe/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+18-->[androidx.core:core:1.13.1] /home/mjprime/.gradle/caches/transforms-4/d5bb0c7e27c6c04f471b7154985dcbfe/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+19
+20    <application
+20-->/home/mjprime/.openclaw/workspace-vidya/builds/shift-alarm-controller/app/src/main/AndroidManifest.xml:5:5-16:19
+21        android:allowBackup="true"
+21-->/home/mjprime/.openclaw/workspace-vidya/builds/shift-alarm-controller/app/src/main/AndroidManifest.xml:6:9-35
+22        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+22-->[androidx.core:core:1.13.1] /home/mjprime/.gradle/caches/transforms-4/d5bb0c7e27c6c04f471b7154985dcbfe/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+23        android:extractNativeLibs="false"
+24        android:label="Shift Alarm Controller"
+24-->/home/mjprime/.openclaw/workspace-vidya/builds/shift-alarm-controller/app/src/main/AndroidManifest.xml:7:9-47
+25        android:theme="@style/Theme.ShiftAlarmController" >
+25-->/home/mjprime/.openclaw/workspace-vidya/builds/shift-alarm-controller/app/src/main/AndroidManifest.xml:8:9-58
+26        <receiver
+26-->/home/mjprime/.openclaw/workspace-vidya/builds/shift-alarm-controller/app/src/main/AndroidManifest.xml:9:9-83
+27            android:name="com.mjprime.shiftalarm.alarms.AlarmReceiver"
+27-->/home/mjprime/.openclaw/workspace-vidya/builds/shift-alarm-controller/app/src/main/AndroidManifest.xml:9:19-55
+28            android:exported="false" />
+28-->/home/mjprime/.openclaw/workspace-vidya/builds/shift-alarm-controller/app/src/main/AndroidManifest.xml:9:56-80
+29
+30        <activity
+30-->/home/mjprime/.openclaw/workspace-vidya/builds/shift-alarm-controller/app/src/main/AndroidManifest.xml:10:9-15:20
+31            android:name="com.mjprime.shiftalarm.MainActivity"
+31-->/home/mjprime/.openclaw/workspace-vidya/builds/shift-alarm-controller/app/src/main/AndroidManifest.xml:10:19-47
+32            android:exported="true" >
+32-->/home/mjprime/.openclaw/workspace-vidya/builds/shift-alarm-controller/app/src/main/AndroidManifest.xml:10:48-71
+33            <intent-filter>
+33-->/home/mjprime/.openclaw/workspace-vidya/builds/shift-alarm-controller/app/src/main/AndroidManifest.xml:11:13-14:29
+34                <action android:name="android.intent.action.MAIN" />
+34-->/home/mjprime/.openclaw/workspace-vidya/builds/shift-alarm-controller/app/src/main/AndroidManifest.xml:12:17-69
+34-->/home/mjprime/.openclaw/workspace-vidya/builds/shift-alarm-controller/app/src/main/AndroidManifest.xml:12:25-66
+35
+36                <category android:name="android.intent.category.LAUNCHER" />
+36-->/home/mjprime/.openclaw/workspace-vidya/builds/shift-alarm-controller/app/src/main/AndroidManifest.xml:13:17-77
+36-->/home/mjprime/.openclaw/workspace-vidya/builds/shift-alarm-controller/app/src/main/AndroidManifest.xml:13:27-74
+37            </intent-filter>
+38        </activity>
+39
+40        <provider
+40-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/mjprime/.gradle/caches/transforms-4/4c634cf7fe946d14e4b5df0a371ac7dd/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:24:9-32:20
+41            android:name="androidx.startup.InitializationProvider"
+41-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/mjprime/.gradle/caches/transforms-4/4c634cf7fe946d14e4b5df0a371ac7dd/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:25:13-67
+42            android:authorities="com.mjprime.shiftalarm.androidx-startup"
+42-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/mjprime/.gradle/caches/transforms-4/4c634cf7fe946d14e4b5df0a371ac7dd/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:26:13-68
+43            android:exported="false" >
+43-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/mjprime/.gradle/caches/transforms-4/4c634cf7fe946d14e4b5df0a371ac7dd/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:27:13-37
+44            <meta-data
+44-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/mjprime/.gradle/caches/transforms-4/4c634cf7fe946d14e4b5df0a371ac7dd/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+45                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+45-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/mjprime/.gradle/caches/transforms-4/4c634cf7fe946d14e4b5df0a371ac7dd/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+46                android:value="androidx.startup" />
+46-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/mjprime/.gradle/caches/transforms-4/4c634cf7fe946d14e4b5df0a371ac7dd/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+47            <meta-data
+47-->[androidx.emoji2:emoji2:1.3.0] /home/mjprime/.gradle/caches/transforms-4/2df20029ce7537a444b99f5e6e7cd480/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+48                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+48-->[androidx.emoji2:emoji2:1.3.0] /home/mjprime/.gradle/caches/transforms-4/2df20029ce7537a444b99f5e6e7cd480/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+49                android:value="androidx.startup" />
+49-->[androidx.emoji2:emoji2:1.3.0] /home/mjprime/.gradle/caches/transforms-4/2df20029ce7537a444b99f5e6e7cd480/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+50            <meta-data
+50-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mjprime/.gradle/caches/transforms-4/e818854fe5929707a7732cbe8fb53325/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+51                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+51-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mjprime/.gradle/caches/transforms-4/e818854fe5929707a7732cbe8fb53325/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+52                android:value="androidx.startup" />
+52-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mjprime/.gradle/caches/transforms-4/e818854fe5929707a7732cbe8fb53325/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+53        </provider>
+54
+55        <service
+55-->[androidx.room:room-runtime:2.6.1] /home/mjprime/.gradle/caches/transforms-4/d1f2cfcb539cec0ec5c73a5e7cb92c60/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+56            android:name="androidx.room.MultiInstanceInvalidationService"
+56-->[androidx.room:room-runtime:2.6.1] /home/mjprime/.gradle/caches/transforms-4/d1f2cfcb539cec0ec5c73a5e7cb92c60/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+57            android:directBootAware="true"
+57-->[androidx.room:room-runtime:2.6.1] /home/mjprime/.gradle/caches/transforms-4/d1f2cfcb539cec0ec5c73a5e7cb92c60/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+58            android:exported="false" />
+58-->[androidx.room:room-runtime:2.6.1] /home/mjprime/.gradle/caches/transforms-4/d1f2cfcb539cec0ec5c73a5e7cb92c60/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+59
+60        <receiver
+60-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mjprime/.gradle/caches/transforms-4/e818854fe5929707a7732cbe8fb53325/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+61            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+61-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mjprime/.gradle/caches/transforms-4/e818854fe5929707a7732cbe8fb53325/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+62            android:directBootAware="false"
+62-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mjprime/.gradle/caches/transforms-4/e818854fe5929707a7732cbe8fb53325/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+63            android:enabled="true"
+63-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mjprime/.gradle/caches/transforms-4/e818854fe5929707a7732cbe8fb53325/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+64            android:exported="true"
+64-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mjprime/.gradle/caches/transforms-4/e818854fe5929707a7732cbe8fb53325/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+65            android:permission="android.permission.DUMP" >
+65-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mjprime/.gradle/caches/transforms-4/e818854fe5929707a7732cbe8fb53325/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+66            <intent-filter>
+66-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mjprime/.gradle/caches/transforms-4/e818854fe5929707a7732cbe8fb53325/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+67                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+67-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mjprime/.gradle/caches/transforms-4/e818854fe5929707a7732cbe8fb53325/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+67-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mjprime/.gradle/caches/transforms-4/e818854fe5929707a7732cbe8fb53325/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+68            </intent-filter>
+69            <intent-filter>
+69-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mjprime/.gradle/caches/transforms-4/e818854fe5929707a7732cbe8fb53325/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+70                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+70-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mjprime/.gradle/caches/transforms-4/e818854fe5929707a7732cbe8fb53325/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+70-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mjprime/.gradle/caches/transforms-4/e818854fe5929707a7732cbe8fb53325/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+71            </intent-filter>
+72            <intent-filter>
+72-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mjprime/.gradle/caches/transforms-4/e818854fe5929707a7732cbe8fb53325/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+73                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+73-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mjprime/.gradle/caches/transforms-4/e818854fe5929707a7732cbe8fb53325/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+73-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mjprime/.gradle/caches/transforms-4/e818854fe5929707a7732cbe8fb53325/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+74            </intent-filter>
+75            <intent-filter>
+75-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mjprime/.gradle/caches/transforms-4/e818854fe5929707a7732cbe8fb53325/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+76                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+76-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mjprime/.gradle/caches/transforms-4/e818854fe5929707a7732cbe8fb53325/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+76-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/mjprime/.gradle/caches/transforms-4/e818854fe5929707a7732cbe8fb53325/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+77            </intent-filter>
+78        </receiver>
+79    </application>
+80
+81</manifest>
